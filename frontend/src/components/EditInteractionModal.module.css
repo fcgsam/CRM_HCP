@@ -1,0 +1,168 @@
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000; padding: 20px;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 14px;
+  width: 100%; max-width: 540px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.18);
+  display: flex; flex-direction: column;
+}
+
+.header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  padding: 22px 24px 16px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.title { font-size: 17px; font-weight: 700; color: var(--gray-900); }
+.sub { font-size: 13px; color: var(--gray-500); margin-top: 2px; }
+
+.closeBtn {
+  border: none; background: none; color: var(--gray-400); cursor: pointer; padding: 2px;
+  border-radius: 6px;
+}
+.closeBtn:hover { background: var(--gray-100); color: var(--gray-700); }
+
+.body {
+  padding: 22px 24px;
+  display: flex; flex-direction: column; gap: 18px;
+}
+
+.fieldRow { display: flex; flex-direction: column; gap: 7px; }
+
+.label {
+  font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .6px;
+  color: var(--gray-600);
+}
+
+.hint {
+  font-size: 12px; color: var(--primary);
+  background: var(--primary-light);
+  padding: 6px 10px; border-radius: 6px;
+  margin-top: -10px;
+}
+
+.select, .input, .textarea {
+  padding: 10px 13px;
+  border: 1px solid var(--gray-300);
+  border-radius: 10px;
+  font-size: 14px; color: var(--gray-900);
+  background: #fff; width: 100%;
+  font-family: inherit;
+}
+
+.select:focus, .input:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+}
+
+.textarea { resize: vertical; line-height: 1.6; }
+
+/* Tags */
+.tagWrap {
+  border: 1px solid var(--gray-300);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex; flex-direction: column; gap: 8px;
+  background: #fff;
+}
+
+.tagWrap:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+}
+
+.tagList {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  min-height: 24px;
+}
+
+.tag {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 100px;
+  font-size: 12px; font-weight: 500;
+}
+
+.tagX {
+  border: none; background: none; cursor: pointer;
+  color: inherit; display: flex; align-items: center; padding: 0;
+  opacity: .7;
+}
+.tagX:hover { opacity: 1; }
+
+.tagRow { display: flex; gap: 7px; }
+
+.tagInput {
+  flex: 1; padding: 7px 10px;
+  border: 1px solid var(--gray-200); border-radius: 7px;
+  font-size: 13px; color: var(--gray-900); font-family: inherit;
+}
+.tagInput:focus { outline: none; border-color: var(--primary); }
+
+.tagAddBtn {
+  display: flex; align-items: center; gap: 4px;
+  padding: 7px 12px;
+  background: var(--primary); color: #fff;
+  border: none; border-radius: 7px;
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.tagAddBtn:hover { background: var(--primary-dark); }
+
+/* Footer */
+.footer {
+  display: flex; justify-content: flex-end; gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid var(--gray-200);
+}
+
+.cancelBtn {
+  padding: 9px 20px;
+  border: 1px solid var(--gray-300); border-radius: 10px;
+  background: #fff; color: var(--gray-600);
+  font-size: 13px; font-weight: 500;
+}
+.cancelBtn:hover { background: var(--gray-50); }
+
+.saveBtn {
+  display: flex; align-items: center; gap: 7px;
+  padding: 9px 22px;
+  background: var(--primary); color: #fff;
+  border: none; border-radius: 10px;
+  font-size: 13px; font-weight: 600;
+}
+.saveBtn:hover:not(:disabled) { background: var(--primary-dark); }
+.saveBtn:disabled { opacity: .6; cursor: not-allowed; }
+
+/* Sentiment selector */
+.sentimentRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sentimentOpt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border: 1px solid var(--gray-300);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--gray-700);
+  transition: all .15s;
+}
+
+.sentimentOpt:hover { border-color: var(--primary); background: var(--primary-light); }
+.sentimentOpt.sentimentActive { border-color: var(--primary); background: var(--primary-light); color: var(--primary); font-weight: 600; }
+.sentimentOpt input { display: none; }

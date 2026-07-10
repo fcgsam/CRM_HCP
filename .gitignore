@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Temp
+*.log
+.tmp/
+
+# Documentation
+TOOL_DEMO_VIDEO_SCRIPT.md
+
+
+.TOOL_DEMO_VIDEO_SCRIPT.md

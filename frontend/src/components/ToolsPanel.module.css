@@ -1,0 +1,411 @@
+.wrap {
+  margin-top: 32px;
+  border-top: 2px dashed var(--gray-200);
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  margin-bottom: 4px;
+}
+.headingIcon { color: #7c3aed; }
+
+/* ── Accordion card ── */
+.card {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  cursor: pointer;
+  color: var(--gray-400);
+  gap: 12px;
+}
+.cardHeader:hover { background: var(--gray-50); }
+
+.cardLeft { display: flex; align-items: flex-start; gap: 12px; flex: 1; }
+
+.iconBox {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardTitle { font-size: 13px; font-weight: 600; color: var(--gray-900); }
+.cardDesc  { font-size: 12px; color: var(--gray-500); margin-top: 2px; }
+
+.cardBody {
+  padding: 16px;
+  border-top: 1px solid var(--gray-100);
+  background: var(--gray-50);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── Inputs ── */
+.input, .textarea {
+  padding: 8px 11px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius);
+  font-size: 13px;
+  background: #fff;
+  color: var(--gray-900);
+  width: 100%;
+  font-family: inherit;
+}
+.input:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,.1);
+}
+.textarea { resize: vertical; line-height: 1.5; }
+
+/* ── Examples ── */
+.examplesLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: .4px;
+}
+
+.examples { display: flex; flex-direction: column; gap: 4px; }
+
+.exampleBtn {
+  text-align: left;
+  padding: 7px 11px;
+  border: 1px solid var(--gray-200);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--gray-600);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all .12s;
+  line-height: 1.4;
+}
+.exampleBtn:hover {
+  background: var(--primary-light);
+  border-color: #bfdbfe;
+  color: var(--primary);
+}
+
+/* ── Run button ── */
+.runBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 600;
+  align-self: flex-start;
+  transition: opacity .15s;
+  cursor: pointer;
+}
+.runBtn:hover:not(:disabled) { opacity: .88; }
+.runBtn:disabled { opacity: .55; cursor: not-allowed; }
+
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Error ── */
+.errorBox {
+  padding: 10px 14px;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: var(--radius);
+  font-size: 12px;
+}
+
+/* ────────────────────────────────────────────────────────────
+   Tool 3 – HCP Profile Card
+──────────────────────────────────────────────────────────── */
+.profileCard {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.profileAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profileName      { font-size: 15px; font-weight: 700; color: var(--gray-900); }
+.profileSpecialty { font-size: 12px; color: var(--gray-500); margin-top: 3px; }
+
+.profileMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--gray-100);
+  background: var(--gray-50);
+}
+.profileMeta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--gray-600);
+}
+
+.interactions      { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.interactionsTitle {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--gray-500);
+  margin-bottom: 2px;
+}
+
+.interactionRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  border-left: 3px solid var(--primary);
+}
+
+.interactionLeft    { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.interactionType    { font-size: 11px; font-weight: 700; text-transform: capitalize; color: var(--primary); }
+.interactionDate    { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--gray-500); }
+.interactionSummary { font-size: 12px; color: var(--gray-700); line-height: 1.6; margin-top: 2px; }
+
+.sentimentPill {
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+.positive { background: #dcfce7; color: #166534; }
+.neutral  { background: #fef9c3; color: #854d0e; }
+.negative { background: #fee2e2; color: #991b1b; }
+
+.noInteractions {
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--gray-400);
+  font-style: italic;
+}
+
+/* ────────────────────────────────────────────────────────────
+   Tool 4 – Sentiment Card
+──────────────────────────────────────────────────────────── */
+.sentimentCard {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sentimentRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sentimentScore {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.sentimentLabel {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.engagementLabel {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-top: 6px;
+}
+
+.signals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.signalTag {
+  padding: 4px 11px;
+  background: var(--gray-100);
+  color: var(--gray-700);
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.recommendation {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--primary-light);
+  border-radius: 8px;
+  font-size: 13px;
+  color: #1e40af;
+  line-height: 1.6;
+  border-left: 3px solid var(--primary);
+}
+
+/* ────────────────────────────────────────────────────────────
+   Tool 5 – Follow-up Card
+──────────────────────────────────────────────────────────── */
+.followupCard {
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  border-left: 4px solid var(--gray-300);
+  transition: all .15s ease;
+}
+
+.recRow:hover {
+  background: #f5f5f5;
+  box-shadow: 0 2px 6px rgba(0,0,0,.05);
+}
+
+.recPriority {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .6px;
+  padding: 4px 8px;
+  flex-shrink: 0;
+  width: auto;
+  border-radius: 4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.recPriority.high {
+  background: #fecaca;
+  color: #991b1b;
+}
+
+.recPriority.medium {
+  background: #fed7aa;
+  color: #92400e;
+}
+
+.recPriority.low {
+  background: #bfdbfe;
+  color: #1e40af;
+}
+
+.recRow.priorityHigh {
+  border-left-color: #dc2626;
+  background: #fef2f2;
+}
+
+.recRow.priorityMedium {
+  border-left-color: #f59e0b;
+  background: #fffbf0;
+}
+
+.recRow.priorityLow {
+  border-left-color: #2563eb;
+  background: #eff6ff;
+}
+
+.recAction    { font-size: 13px; font-weight: 600; color: var(--gray-900); line-height: 1.4; }
+.recRationale { font-size: 12px; color: var(--gray-500); margin-top: 4px; line-height: 1.5; }
+
+.recSection      { display: flex; flex-direction: column; gap: 6px; padding-top: 4px; }
+.recSectionTitle {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .4px;
+  color: var(--gray-500);
+}
+
+.tagRow { display: flex; flex-wrap: wrap; gap: 5px; }
+
+.productTag {
+  padding: 3px 10px;
+  background: #dbeafe;
+  color: #1e40af;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.timing {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--gray-600);
+  padding: 8px 12px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+
